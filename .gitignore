@@ -21,3 +21,6 @@ Thumbs.db
 
 # npm cache
 .npm-cache/
+
+# File organizer logs
+.file_organizer_logs/
